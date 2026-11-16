@@ -54,7 +54,6 @@ Recipes converted to Markdown from the family recipe collection.
 - 🍪 [Italian Fig Cookies (Cuccidati)](cookies/italian-fig-cookies-cuccidati.md)
 - 🍪 [Keto Shortbread Cookies](cookies/keto-shortbread-cookies.md)
 - 🍪 [Peppermint Meringue Cookie Recipe](cookies/peppermint-meringue-cookies.md)
-- 🍪 [Polka Daters](cookies/polka-daters.md)
 - 🍪 [Snickerdoodles (Gluten Free)](cookies/snickerdoodles-gluten-free.md)
 - 🍪 [Valentine's Day Meringue Kisses](cookies/valentine-meringue-kisses.md)
 - 🍪 [Vanilla Meringue Cookies](cookies/vanilla-meringue-cookies.md)
@@ -69,6 +68,7 @@ Recipes converted to Markdown from the family recipe collection.
 - 🍯 [Apple-Date Bars](bars/apple-date-bars.md)
 - 🍯 [Cranberry Bliss Bars (Starbucks Copycat)](bars/cranberry-bliss-bars.md)
 - 🍯 [Pecan Pie Bars](bars/pecan-pie-bars.md)
+- 🍯 [Polka Daters](bars/polka-daters.md)
 - 🍯 [Small Batch Lemon Bars](bars/small-batch-lemon-bars.md)
 - 🍯 [Strawberry Rhubarb Crumb Bars](bars/strawberry-rhubarb-crumb-bars.md)
 
