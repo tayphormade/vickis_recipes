@@ -108,7 +108,6 @@ Recipes converted to Markdown from the family recipe collection.
 ## Cheesecakes
 
 - 🧀 [Benihana Mandarin Orange Cheesecake](cheesecakes/benihana-mandarin-orange-cheesecake.md)
-- 🧀 [Cheese Cake II](cheesecakes/cheese-cake-ii.md)
 - 🧀 [Cheesecake Factory Pumpkin Pecan Cheesecake](cheesecakes/cheesecake-factory-pumpkin-pecan-cheesecake.md)
 - 🧀 [Cheesecake I](cheesecakes/cheesecake-i.md)
 - 🧀 [Cheesecake II](cheesecakes/cheesecake-ii.md)
