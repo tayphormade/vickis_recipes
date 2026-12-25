@@ -10,94 +10,94 @@ Recipes from the family recipe collection, grouped by type.
 - 🥘 [Stews](#stews-5) (5)
 - 🌶️ [Chili](#chili-20) (20)
 
-### 🍽️ Main dishes (297)
+### 🍽️ Main dishes (312)
 
 - 🥩 [Beef](#beef-37) (37)
-- 🥓 [Pork](#pork-27) (27)
-- 🍗 [Chicken](#chicken-46) (46)
-- 🦐 [Seafood](#seafood-45) (45)
-- 🍔 [Burgers](#burgers-18) (18)
-- 🥪 [Sandwiches](#sandwiches-29) (29)
+- 🥓 [Pork](#pork-30) (30)
+- 🍗 [Chicken](#chicken-51) (51)
+- 🦐 [Seafood](#seafood-49) (49)
+- 🍔 [Burgers](#burgers-19) (19)
+- 🥪 [Sandwiches](#sandwiches-28) (28)
 - 🌮 [Tacos](#tacos-18) (18)
 - 🌯 [Burritos](#burritos-10) (10)
 - 🧀 [Quesadillas](#quesadillas-4) (4)
 - 🫔 [Enchiladas](#enchiladas-15) (15)
 - 🍕 [Pizza](#pizza-12) (12)
-- 🍝 [Pasta](#pasta-23) (23)
+- 🍝 [Pasta](#pasta-26) (26)
 - 🍜 [Noodles](#noodles-13) (13)
 
-### 🥗 Beans, rice and vegetables (71)
+### 🥗 Beans, rice and vegetables (72)
 
 - 🫘 [Beans](#beans-21) (21)
-- 🍚 [Rice and grains](#rice-and-grains-10) (10)
+- 🍚 [Rice and grains](#rice-and-grains-11) (11)
 - 🥔 [Potatoes](#potatoes-9) (9)
 - 🥕 [Vegetables](#vegetables-31) (31)
 
-### 🥗 Salads and slaws (48)
+### 🥗 Salads and slaws (47)
 
-- 🥗 [Salads](#salads-48) (48)
+- 🥗 [Salads](#salads-47) (47)
 
-### 🍞 Breads and rolls (95)
+### 🍞 Breads and rolls (103)
 
-- 🥖 [Breads](#breads-32) (32)
-- 🥯 [Rolls](#rolls-15) (15)
-- 🫓 [Sourdough](#sourdough-23) (23)
+- 🥖 [Breads](#breads-36) (36)
+- 🥯 [Rolls](#rolls-16) (16)
+- 🫓 [Sourdough](#sourdough-24) (24)
 - 🍞 [Quick breads](#quick-breads-7) (7)
 - 🫓 [Flatbreads](#flatbreads-6) (6)
 - 🌮 [Tortillas](#tortillas-10) (10)
-- 🧇 [Crackers](#crackers-2) (2)
+- 🧇 [Crackers](#crackers-4) (4)
 
-### 🍳 Breakfast (36)
+### 🍳 Breakfast (37)
 
 - 🥚 [Eggs and breakfast](#eggs-and-breakfast-15) (15)
 - 🥞 [Pancakes and waffles](#pancakes-and-waffles-3) (3)
-- 🧁 [Muffins](#muffins-12) (12)
+- 🧁 [Muffins](#muffins-13) (13)
 - 🫓 [Scones](#scones-6) (6)
 
 ### 🍰 Sweets and baked goods (180)
 
 - 🎂 [Cakes](#cakes-34) (34)
 - 🍰 [Cheesecakes](#cheesecakes-11) (11)
-- 🍪 [Cookies](#cookies-13) (13)
+- 🍪 [Cookies](#cookies-14) (14)
 - 🍫 [Brownies](#brownies-2) (2)
 - 🍯 [Bars](#bars-7) (7)
 - 🥧 [Pies](#pies-15) (15)
 - 🍓 [Tarts](#tarts-6) (6)
 - 🥐 [Pastries](#pastries-15) (15)
 - 🥐 [Croissants](#croissants-6) (6)
-- 🍩 [Donuts](#donuts-10) (10)
+- 🍩 [Donuts](#donuts-9) (9)
 - 🧁 [Frostings](#frostings-7) (7)
 - 🍮 [Puddings](#puddings-13) (13)
 - 🍑 [Fruit desserts](#fruit-desserts-7) (7)
 - 🍨 [Ice cream](#ice-cream-7) (7)
 - 🍬 [Candy](#candy-27) (27)
 
-### 🥤 Beverages (44)
+### 🥤 Beverages (49)
 
-- 🍹 [Drinks](#drinks-25) (25)
+- 🍹 [Drinks](#drinks-28) (28)
 - ☕ [Coffee](#coffee-8) (8)
 - 🍵 [Tea](#tea-7) (7)
-- 🥤 [Smoothies](#smoothies-4) (4)
+- 🥤 [Smoothies](#smoothies-6) (6)
 
-### 🧂 Sauces, seasonings and mixes (123)
+### 🧂 Sauces, seasonings and mixes (120)
 
-- 🥫 [Sauces](#sauces-79) (79)
-- 🧂 [Seasonings](#seasonings-28) (28)
-- 🥣 [Mixes](#mixes-16) (16)
+- 🥫 [Sauces](#sauces-80) (80)
+- 🧂 [Seasonings](#seasonings-22) (22)
+- 🥣 [Mixes](#mixes-18) (18)
 
 ### 🫙 Canning and preserving (93)
 
 - 🫙 [Canning](#canning-93) (93)
 
-### 🥨 Appetizers and snacks (17)
+### 🥨 Appetizers and snacks (18)
 
-- 🧆 [Appetizers](#appetizers-17) (17)
+- 🧆 [Appetizers](#appetizers-18) (18)
 
-### 🗂️ Miscellaneous (70)
+### 🗂️ Miscellaneous (41)
 
-- 🍴 [Other](#other-70) (70)
+- 🍴 [Other](#other-41) (41)
 
-Total: 1137 recipes.
+Total: 1135 recipes.
 
 ## Soups and chili
 
@@ -215,12 +215,14 @@ Total: 1137 recipes.
 - [Truffle Butter Steaks](beef/truffle-butter-steaks.md)
 - [“Prime” Rib Roast](beef/prime-rib-roast.md)
 
-### Pork (27)
+### Pork (30)
 
+- [5-Spice Pork Stir Fry](pork/5-spice-pork-stir-fry.md)
 - [Braised Pork Meatballs](pork/brasised-pork-meatballs.md)
 - [Brown Butter Pork Chops](pork/brown-butter-pork-chops.md)
 - [Classic Traditional American Bacon](pork/classic-traditional-american-bacon.md)
 - [Crock Pot Pork Roast](pork/crock-pot-pork-roast.md)
+- [Five-Spice Pork Chops](pork/five-spice-pork-chops.md)
 - [French Onion Pork Chops](pork/french-onion-pork-chops.md)
 - [German Pork Chops and Sauerkraut](pork/german-pork-chops-and-sauerkraut.md)
 - [Glazed Pork](pork/glazed-pork.md)
@@ -240,12 +242,13 @@ Total: 1137 recipes.
 - [Pork Meatballs With Chipotle Aioli](pork/pork-meatballs-with-chipotle-aioli.md)
 - [Pork With Cherry BBQ Sauce](pork/pork-with-cherry-bbq-sauce.md)
 - [Pork With Creole Dijonnaise](pork/pork-with-creole-dijonnaise.md)
+- [Pressure Cooker Kalua Pig](pork/pressure-cooker-kalua-pig.md)
 - [Pulled Pork with BBQ](pork/pulled-pork-with-bbq.md)
 - [Roasted Sausages & Sauerkraut](pork/roasted-sausages-and-sauerkraut.md)
 - [Sage-Roasted Pork Chops](pork/sage-roasted-pork-chops.md)
 - [Sweet Italian Sausage](pork/sweet-italian-sausage.md)
 
-### Chicken (46)
+### Chicken (51)
 
 - [Air Fryer Chicken Thighs](chicken/air-fryer-chicken-thighs.md)
 - [Asian Glazed Chicken Thighs](chicken/asian-glazed-chicken-thighs.md)
@@ -259,7 +262,9 @@ Total: 1137 recipes.
 - [Coconut Chicken Curry](chicken/coconut-chicken-curry.md)
 - [Crispy Southern Chicken](chicken/crispy-southern-chicken.md)
 - [Cumin-Spiced Pork Chops](chicken/cumin-spiced-pork-chops.md)
+- [Curry-Spiced Chicken](chicken/curry-spiced-chicken.md)
 - [Dill Roasted Chicken](chicken/dill-roasted-chicken.md)
+- [Five Spice Chicken](chicken/five-spice-chicken.md)
 - [Garlic-Herb Chicken & Sun-Dried Tomatoes](chicken/garlic-herb-chicken-and-sun-dried-tomatoes.md)
 - [Goose and Kraut](chicken/goose-and-kraut.md)
 - [Grilled Chicken Skewers With Toum (Shish Taouk)](chicken/grilled-chicken-skewers-with-toum.md)
@@ -267,10 +272,12 @@ Total: 1137 recipes.
 - [Honey Fried Chicken](chicken/honey-fried-chicken.md)
 - [Honey Garlic Chicken Fried Rice](chicken/honey-garlic-chicken-fried-rice.md)
 - [How to Cook Frozen Chicken in Instant Pot](chicken/how-to-cook-frozen-chicken-in-instant-pot.md)
+- [KFC Original Recipe](chicken/kfc-original-recipe.md)
 - [Korean Chicken Bulgogi](chicken/korean-chicken-bulgogi.md)
 - [Kung Pao Chicken – Copycat Panda Express Recipe](chicken/kung-pao-chicken-copycat-panda-express.md)
 - [Macro-Friendly, High Protein Pollo Asado (Air Fried)](chicken/macro-friendly-high-protein-pollo-asado-air-fried.md)
 - [Orange Chicken](chicken/orange-chicken.md)
+- [Original Chick-Fil-A Chicken Nuggets](chicken/original-chick-fil-a-chicken-nuggets.md)
 - [Oven-Fried Chicken](chicken/oven-fried-chicken.md)
 - [Oven-Fried Chicken (Cooking Light)](chicken/oven-fried-chicken-cooking-light.md)
 - [Panda Express Orange Chicken](chicken/panda-express-orange-chicken.md)
@@ -280,6 +287,7 @@ Total: 1137 recipes.
 - [Red Curry Chicken](chicken/red-curry-chicken.md)
 - [Relaxed Roast Goose](chicken/relaxed-roast-goose.md)
 - [Roast Duck](chicken/roast-duck.md)
+- [Roast Goose with Five Spice and Honey](chicken/roast-goose-with-five-spice-and-honey.md)
 - [Roasted Duck Fat Potatoes](chicken/roasted-duck-fat-potatoes.md)
 - [Roasted Heritage Turkey](chicken/roasted-heritage-turkey.md)
 - [Roasted Italian Chicken Thighs](chicken/roasted-italian-chicken-thighs.md)
@@ -294,7 +302,7 @@ Total: 1137 recipes.
 - [Thyme-Roasted Chicken](chicken/thyme-roasted-chicken.md)
 - [Walnut-Crusted Chicken & Honey Thyme Sauce](chicken/walnut-crusted-chicken-and-honey-thyme-sauce.md)
 
-### Seafood (45)
+### Seafood (49)
 
 - [Balsamic Tuna Steak](seafood/balsamic-tuna-steak.md)
 - [Best Salmon Patties](seafood/best-salmon-patties.md)
@@ -303,6 +311,7 @@ Total: 1137 recipes.
 - [Cajun Shrimp with Bacon](seafood/cajun-shrimp-with-bacon.md)
 - [Cajun Sole](seafood/cajun-sole.md)
 - [Cantonese Steamed Fish](seafood/cantonese-steamed-fish.md)
+- [Caribbean-Spiced Tilapia](seafood/caribbean-spiced-tilapia.md)
 - [Cedar Plank Salmon](seafood/cedar-plank-salmon.md)
 - [Chipotle Lime Shrimp Bowls](seafood/chipotle-lime-shrimp-bowls.md)
 - [Cod Piccata](seafood/cod-piccata.md)
@@ -311,15 +320,18 @@ Total: 1137 recipes.
 - [Crispy Fish Sticks](seafood/crispy-fish-sticks.md)
 - [Crispy Salmon With Fennel-Date Salad](seafood/crispy-salmon-with-fennel-date-salad.md)
 - [Crispy Salmon with Risotto and Slow-Roasted Tomatoes](seafood/crispy-salmon-with-risotto-and-slow-roasted-tomatoes.md)
+- [Cuban-Spiced Barramundi](seafood/cuban-spiced-barramundi.md)
 - [Fish Sticks](seafood/fish-sticks.md)
 - [Fleming's & Bonefish Grill Potatoes Au Gratin Copycat](seafood/flemings-and-bonefish-grill-potatoes-au-gratin-copycat.md)
 - [Garlic Dijon Salmon Paleo Gluten Free](seafood/garlic-dijon-salmon-paleo-gluten-free.md)
 - [Green Curry Cod](seafood/green-curry-cod.md)
 - [Grilled Salmon with Ginger-Orange Mustard Glaze](seafood/grilled-salmon-with-ginger-orange-mustard-glaze.md)
+- [Harissa-Spiced Shrimp](seafood/harissa-spiced-shrimp.md)
 - [How to Cook Frozen Raw Shrimp](seafood/how-to-cook-frozen-raw-shrimp.md)
 - [Lemon Dill Tuna Keto Paleo Gluten Free](seafood/lemon-dill-tuna-keto-paleo-gluten-free.md)
 - [Lemon Pepper Tuna Keto Paleo Glutenfree](seafood/lemon-pepper-tuna-keto-paleo-glutenfree.md)
 - [Lemon-Dill Tuna](seafood/lemon-dill-tuna.md)
+- [Lemon-Pepper Tuna](seafood/lemon-pepper-tuna.md)
 - [Miso-Glazed Black Cod](seafood/miso-glazed-black-cod.md)
 - [Pappadeaux Snapper Ponchartrain](seafood/pappadeaux-snapper-ponchartrain.md)
 - [Poor Man's Lobster (Butter Baked Cod)](seafood/poor-mans-lobster-butter-baked-cod.md)
@@ -342,7 +354,7 @@ Total: 1137 recipes.
 - [Tropical Teriyaki Sockeye Salmon Bowls](seafood/tropical-teriyaki-sockeye-salmon-bowls.md)
 - [Tuscan Salmon Fettuccini Alfredo](seafood/tuscan-salmon-fettuccini-alfredo.md)
 
-### Burgers (18)
+### Burgers (19)
 
 - [Barbecue Cheeseburgers](burgers/barbecue-cheeseburgers.md)
 - [Barbecue Pork Cheeseburgers](burgers/barbecue-pork-cheeseburgers.md)
@@ -353,6 +365,7 @@ Total: 1137 recipes.
 - [Cherry BBQ Pork Patties](burgers/cherry-bbq-pork-patties.md)
 - [Copycat In-N-Out Double-Double Animal-Style Burger](burgers/copycat-in-n-out-double-double-animal-style-burger.md)
 - [Greek Beef & Feta Patties](burgers/greek-beef-and-feta-patties.md)
+- [In-N-Out Double-Double](burgers/in-n-out-double-double.md)
 - [Irish Pork Burger](burgers/irish-pork-burger.md)
 - [Leftover Chicken Patties](burgers/leftover-chicken-patties.md)
 - [Millet Italian Sausage Patties](burgers/millet-italian-sausage-patties.md)
@@ -363,16 +376,17 @@ Total: 1137 recipes.
 - [So Easy Salmon Patties](burgers/so-easy-salmon-patties.md)
 - [Southwest Fajita Cheeseburgers](burgers/southwest-fajita-cheeseburgers.md)
 
-### Sandwiches (29)
+### Sandwiches (28)
 
 - [A Quick and Easy Hot Dog Buns Recipe](sandwiches/quick-and-easy-hot-dog-buns.md)
 - [Buttery Hot Dog Buns](sandwiches/buttery-hot-dog-buns.md)
+- [Cheddar's Monte Cristo](sandwiches/cheddars-monte-cristo.md)
 - [Chick-fil-A Honey Pepper Pimento Chicken Sandwich](sandwiches/chick-fil-a-honey-pepper-pimento-chicken-sandwich.md)
 - [Cuban Chicken Wraps](sandwiches/cuban-chicken-wraps.md)
+- [Disney's Famous Grilled Cheese](sandwiches/disneys-famous-grilled-cheese.md)
 - [Einkorn Sandwich Bread](sandwiches/einkorn-sandwich-bread.md)
 - [Healthy Sandwich Bread](sandwiches/healthy-sandwich-bread.md)
 - [Hoagie Rolls](sandwiches/hoagie-rolls.md)
-- [Homemade Hotdog Bites with Jalapeño Beer Cheese Sauce](sandwiches/homemade-hotdog-bites-with-jalapeno-beer-cheese-sauce.md)
 - [Hot Dog/Hamburger Buns/Rolls/Cinnamon Buns Dough Cycle](sandwiches/buns-hamburger-hot-dog.md)
 - [KA Classic White Sandwich Bread](sandwiches/ka-classic-white-sandwich-bread.md)
 - [KA Hamburger Hot Dog Buns](sandwiches/ka-hamburger-hot-dog-buns.md)
@@ -388,12 +402,10 @@ Total: 1137 recipes.
 - [Soft Hot Dog Bun!!!!!!](sandwiches/soft-hot-dog-bun.md)
 - [Steak Banh Mi Bowl](sandwiches/steak-banh-mi-bowl.md)
 - [Steak Banh Mi Bowls](sandwiches/steak-banh-mi-bowls.md)
-- [Substitute for Powdered Sugar](sandwiches/substitute-for-powdered-sugar.md)
 - [Surprisingly Simple Sandwich Bread](sandwiches/surprisingly-simple-sandwich-bread.md)
 - [Taco Bell Crunchwrap](sandwiches/taco-bell-crunchwrap.md)
 - [The Italian submarine subs](sandwiches/the-italian-submarine-subs.md)
 - [The Perfect Duck Sandwich](sandwiches/the-perfect-duck-sandwich.md)
-- [Wonton Wrapers](sandwiches/wonton-wrapers.md)
 
 ### Tacos (18)
 
@@ -469,7 +481,7 @@ Total: 1137 recipes.
 - [New York Style Pizza](pizza/new-york-style-pizza.md)
 - [New York White Pizza](pizza/new-york-white-pizza.md)
 
-### Pasta (23)
+### Pasta (26)
 
 - [3 Ingredient Baked Ravioli (A.K.A. Lazy Lasagna)](pasta/3-ingredient-baked-ravioli-aka-lazy-lasagna.md)
 - [Baked Ziti](pasta/baked-ziti.md)
@@ -479,12 +491,14 @@ Total: 1137 recipes.
 - [Creamy Truffle & Mushroom Linguine](pasta/creamy-truffle-and-mushroom-linguine.md)
 - [Creamy, Light Macaroni and Cheese](pasta/creamy-light-macaroni-and-cheese.md)
 - [Farfalle Pasta Bowls With Pesto](pasta/farfalle-pasta-bowls-with-pesto.md)
+- [Grandma's Polish Perogies](pasta/grandmas-polish-perogies.md)
 - [Homemade Gluten Free Pasta](pasta/homemade-gluten-free-pasta.md)
 - [Instant Pot for One: Alfredo Cheese Tortellini with Bacon and Peas](pasta/instant-pot-for-one-alfredo-cheese-tortellini-with-bacon-and-peas.md)
 - [Instant Pot Mac and Cheese](pasta/instant-pot-mac-and-cheese.md)
 - [Mac N Cheese and Pasta Bake](pasta/mac-n-cheese-and-pasta-bake.md)
 - [Maggiano's Famous Rigatoni "D"](pasta/maggianos-famous-rigatoni-d.md)
 - [Penne With Mushroom Cream Sauce](pasta/penne-with-mushroom-cream-sauce.md)
+- [Pierogi](pasta/pierogi.md)
 - [Pizza Hut Meaty Marinara Pasta](pasta/pizza-hut-meaty-marinara-pasta.md)
 - [Roasted Veggie Couscous Bowls](pasta/roasted-veggie-couscous-bowls.md)
 - [Salmon Alfredo Pasta](pasta/salmon-alfredo-pasta.md)
@@ -494,6 +508,7 @@ Total: 1137 recipes.
 - [Spaghetti with Parmesan and Bacon](pasta/spaghetti-with-parmesan-and-bacon.md)
 - [Stouffer's Macaroni & Cheese](pasta/stouffers-macaroni-and-cheese.md)
 - [Whole-egg Pasta](pasta/whole-egg-pasta.md)
+- [Wonton Wrapers](pasta/wonton-wrapers.md)
 
 ### Noodles (13)
 
@@ -537,13 +552,14 @@ Total: 1137 recipes.
 - [Traditional Cowboy Beans](beans/traditional-cowboy-beans.md)
 - [Well-fried Beans](beans/well-fried-beans.md)
 
-### Rice and grains (10)
+### Rice and grains (11)
 
 - [Ancho Lime Sweet Potato Bowls](rice-and-grains/ancho-lime-sweet-potato-bowls.md)
 - [Asian Rice Pilaf](rice-and-grains/asian-rice-pilaf.md)
 - [Blackened Cauliflower Bowls](rice-and-grains/blackened-cauliflower-bowls.md)
 - [How to Make Yellow Rice](rice-and-grains/how-to-make-yellow-rice.md)
 - [Korean-Style Fried Rice With Kimchi](rice-and-grains/korean-style-fried-rice-with-kimchi.md)
+- [Paella](rice-and-grains/paella.md)
 - [Popeye's Red Beans and Rice](rice-and-grains/popeyes-red-beans-and-rice.md)
 - [Red Tomato Rice](rice-and-grains/red-tomato-rice.md)
 - [Sweet & Spicy Orange Cauliflower Bowls](rice-and-grains/sweet-and-spicy-orange-cauliflower-bowls.md)
@@ -598,7 +614,7 @@ Total: 1137 recipes.
 
 ## Salads and slaws
 
-### Salads (48)
+### Salads (47)
 
 - [Authentic Chick-fil-A Cole Slaw](salads/authentic-chick-fil-a-cole-slaw.md)
 - [BBQ Pork Meatloaves & Cabbage Apple Slaw](salads/bbq-pork-meatloaves-and-cabbage-apple-slaw.md)
@@ -634,7 +650,6 @@ Total: 1137 recipes.
 - [New York Deli Shrimp Salad](salads/new-york-deli-shrimp-salad.md)
 - [Old Fashioned Ham Salad](salads/old-fashioned-ham-salad.md)
 - [Orange-Sesame Chicken Salad](salads/orange-sesame-chicken-salad.md)
-- [Oriental Spicy Chicken Salad](salads/oriental-spicy-chicken-salad.md)
 - [Pepperoni Pasta Salad](salads/pepperoni-pasta-salad.md)
 - [Quinoa Tabbouleh](salads/quinoa-tabbouleh.md)
 - [Rudy's Coleslaw](salads/rudys-coleslaw.md)
@@ -651,7 +666,7 @@ Total: 1137 recipes.
 
 ## Breads and rolls
 
-### Breads (32)
+### Breads (36)
 
 - [Ancient Egyptian Bread](breads/ancient-egyptian-bread.md)
 - [Auntie Anne's Pretzels](breads/auntie-annes-pretzels.md)
@@ -673,20 +688,24 @@ Total: 1137 recipes.
 - [Flaky Bread (Malawah)](breads/flaky-bread-malawah.md)
 - [Golden Kamut Bread](breads/golden-kamut-bread.md)
 - [How to Make a Dark and Rich Eastern European Style Rye Bread](breads/how-to-make-a-dark-and-rich-eastern-european-style-rye-bread.md)
+- [How to Make Kamut® Sandwich Bread](breads/how-to-make-kamut-sandwich-bread.md)
 - [How to Make the Official Dollywood Cinnamon Bread French Toast Casserole](breads/dollywood-cinnamon-bread-french-toast-casserole.md)
 - [Italian Bread with Sourdough Starter](breads/italian-bread-with-sourdough-starter.md)
 - [Keto Bagel Bites](breads/keto-bagel-bites.md)
 - [Kim's Gluten Free Bread Flour Blend](breads/kims-gluten-free-bread-flour-blend.md)
 - [No Knead Bread](breads/no-knead-bread.md)
+- [Pain de Campagne (Country Bread)](breads/pain-de-campagne-country-bread.md)
+- [Pan Cubano](breads/pan-cubano.md)
 - [Portuguese Sweet Bread](breads/portuguese-sweet-bread.md)
 - [Quick, Gluten-Free Blender Fluffy Bread](breads/quick-gluten-free-blender-fluffy-bread.md)
 - [Spiced Pumpkin Loaf](breads/spiced-pumpkin-loaf.md)
 - [Squash Bread](breads/squash-bread.md)
 - [Starbucks Iced Lemon Loaf](breads/starbucks-iced-lemon-loaf.md)
+- [Stromboli](breads/stromboli.md)
 - [Sweet Potato Bread with Pecans](breads/sweet-potato-bread-with-pecans.md)
 - [Whole Wheat Sourdough Burger Buns](breads/whole-wheat-sourdough-burger-buns.md)
 
-### Rolls (15)
+### Rolls (16)
 
 - [Brioche Bread](rolls/brioche-bread.md)
 - [Cinnamon Honey Butter for your Homemade Rolls](rolls/cinnamon-honey-butter-for-your-homemade-rolls.md)
@@ -701,10 +720,11 @@ Total: 1137 recipes.
 - [Pumpkin Shaped Rolls](rolls/pumpkin-shaped-rolls.md)
 - [Refrigerator Rolls](rolls/refrigerator-rolls.md)
 - [Sally Lunn Bun](rolls/sally-lunn-bun.md)
+- [School Lunchroom Cafeteria Rolls](rolls/school-lunchroom-cafeteria-rolls.md)
 - [Texas Roadhouse Bread Rolls](rolls/texas-roadhouse-bread-rolls.md)
 - [Texas Roadhouse Bread Rolls Homemade with Cinnamon Butter](rolls/texas-roadhouse-bread-rolls-homemade-with-cinnamon-butter.md)
 
-### Sourdough (23)
+### Sourdough (24)
 
 - [123Sourdough](sourdough/123sourdough.md)
 - [Ancient Grains Bread Bakery Boule Scalded Method](sourdough/ancient-grains-bread-bakery-boule-scalded-method.md)
@@ -718,6 +738,7 @@ Total: 1137 recipes.
 - [Everyday Sourdough Bread](sourdough/everyday-sourdough-bread.md)
 - [Gluten Free Sourdough Starter](sourdough/gluten-free-sourdough-starter.md)
 - [Gluten Free Sourdough Starter Wild Yeast Starter](sourdough/gluten-free-sourdough-starter-wild-yeast-starter.md)
+- [How to Revive the Dry Start](sourdough/how-to-revive-the-dry-start.md)
 - [Kaiser Northwest Sourdough](sourdough/kaiser-northwest-sourdough.md)
 - [Kate's Soft Sourdough Master Recipe - Venison for Dinner](sourdough/kates-soft-sourdough-master-recipe-venison-for-dinner.md)
 - [Motherdough Northwest Sourdough](sourdough/motherdough-northwest-sourdough.md)
@@ -762,10 +783,12 @@ Total: 1137 recipes.
 - [Simple Tortillas](tortillas/simple-tortillas.md)
 - [Whole Wheat Sourdough Tortillas](tortillas/whole-wheat-sourdough-tortillas.md)
 
-### Crackers (2)
+### Crackers (4)
 
 - [Gluten Free Ritz Style Crackers](crackers/gluten-free-ritz-style-crackers.md)
+- [Hardtack](crackers/hardtack.md)
 - [Homemade Cheddar Crackers](crackers/homemade-cheddar-crackers.md)
+- [Nabisco Honey Maid Grahams](crackers/nabisco-honey-maid-grahams.md)
 
 ## Breakfast
 
@@ -793,7 +816,7 @@ Total: 1137 recipes.
 - [Fluffy Blueberry Pancakes](pancakes-waffles/fluffy-blueberry-pancakes.md)
 - [Waffles I](pancakes-waffles/waffles-i.md)
 
-### Muffins (12)
+### Muffins (13)
 
 - [Banana Muffins II](muffins/banana-muffins-ii.md)
 - [Blueberry Pumpkin Muffins](muffins/blueberry-pumpkin-muffins.md)
@@ -802,6 +825,7 @@ Total: 1137 recipes.
 - [Healthy Blueberry Muffins](muffins/healthy-blueberry-muffins.md)
 - [Lemon Poppy Seed Muffins](muffins/lemon-poppy-seed-muffins.md)
 - [Lemon-Blueberry Muffins](muffins/lemon-blueberry-muffins.md)
+- [Moist Pumpkin Spice Muffins (With Cream Cheese Frosting)](muffins/moist-pumpkin-spice-muffins.md)
 - [Morning Glory Muffins](muffins/morning-glory-muffins.md)
 - [Quick and Easy Blueberry Muffins](muffins/quick-and-easy-blueberry-muffins.md)
 - [Reduced-Fat Otis Spunkmeyer Wild Blueberry Muffins](muffins/reduced-fat-otis-spunkmeyer-wild-blueberry-muffins.md)
@@ -870,7 +894,7 @@ Total: 1137 recipes.
 - [Microwave Cheesecake for One](cheesecakes/microwave-cheesecake-for-one.md)
 - [No-Bake Pumpkin Cheesecake](cheesecakes/no-bake-pumpkin-cheesecake.md)
 
-### Cookies (13)
+### Cookies (14)
 
 - [Almond Macaroons](cookies/almond-macaroons.md)
 - [Chocolate Brownie Cookies](cookies/chocolate-brownie-cookies.md)
@@ -883,6 +907,7 @@ Total: 1137 recipes.
 - [Keto Shortbread Cookies](cookies/keto-shortbread-cookies.md)
 - [Peppermint Meringue Cookie Recipe](cookies/peppermint-meringue-cookies.md)
 - [Snickerdoodles (Gluten Free)](cookies/snickerdoodles-gluten-free.md)
+- [Top Secret Recipes Version of Doubletree Hotel's Chocolate Chip](cookies/top-secret-recipes-version-of-doubletree-hotels-chocolate-chip.md)
 - [Valentine's Day Meringue Kisses](cookies/valentine-meringue-kisses.md)
 - [Vanilla Meringue Cookies](cookies/vanilla-meringue-cookies.md)
 
@@ -955,7 +980,7 @@ Total: 1137 recipes.
 - [Pain au Chocolat](croissants/pain-au-chocolat.md)
 - [Pain aux Raisins](croissants/pain-aux-raisins.md)
 
-### Donuts (10)
+### Donuts (9)
 
 - [Apple Fritters](donuts/apple-fritters.md)
 - [Basic Yeast Donuts](donuts/basic-yeast-donuts.md)
@@ -966,7 +991,6 @@ Total: 1137 recipes.
 - [Incredible Gluten Free Yeast Donuts](donuts/incredible-gluten-free-yeast-donuts.md)
 - [My Mom's Raised Doughnuts](donuts/my-moms-raised-doughnuts.md)
 - [Pumpkin Churro Doughnuts](donuts/pumpkin-churro-doughnuts.md)
-- [Sourdough Donuts](donuts/sourdough-donuts.md)
 
 ### Frostings (7)
 
@@ -1046,7 +1070,7 @@ Total: 1137 recipes.
 
 ## Beverages
 
-### Drinks (25)
+### Drinks (28)
 
 - [ABC Juice](drinks/abc-juice.md)
 - [Almond Milk](drinks/almond-milk.md)
@@ -1061,11 +1085,14 @@ Total: 1137 recipes.
 - [Homemade Electrolyte Drink](drinks/homemade-electrolyte-drink.md)
 - [Homemade Infant's Goat Milk Formula](drinks/homemade-infants-goat-milk-formula.md)
 - [Homemade Mulled Wine Jar](drinks/homemade-mulled-wine-jar.md)
+- [Lime Rickey](drinks/lime-rickey.md)
 - [Make Your Own Coconut Water](drinks/make-your-own-coconut-water.md)
 - [Make Your Own Wine Vinegar](drinks/make-your-own-wine-vinegar.md)
+- [Mint Syrup](drinks/mint-syrup.md)
 - [My Famous Rum Punch](drinks/my-famous-rum-punch.md)
 - [Oat Milk Creamer Using Steel Cut Oats No Slime!](drinks/oat-milk-creamer-using-steel-cut-oats-no-slime.md)
 - [Quick Oat Milk and Energy Balls](drinks/quick-oat-milk-and-energy-balls.md)
+- [Quinine Syrup](drinks/quinine-syrup.md)
 - [Root Beer](drinks/root-beer.md)
 - [Soy Milk](drinks/soy-milk.md)
 - [Starbucks Pink Drink with Chocolate Cold Foam](drinks/starbucks-pink-drink-with-chocolate-cold-foam.md)
@@ -1095,16 +1122,18 @@ Total: 1137 recipes.
 - [Milo's Famous Sweet Tea Copycat by Todd Wilbur](tea/milos-famous-sweet-tea-copycat-by-todd-wilbur.md)
 - [Raspberry Hibiscus Iced Tea The Almond Eater](tea/raspberry-hibiscus-iced-tea-the-almond-eater.md)
 
-### Smoothies (4)
+### Smoothies (6)
 
 - [Deluxe Protein Shakes](smoothies/deluxe-protein-shakes.md)
 - [Dr. Oz's 30/30 Smoothie](smoothies/dr-ozs-30-30-smoothie.md)
 - [Mango-Tango Spinach Smoothie](smoothies/mango-tango-spinach-smoothie.md)
 - [Pina Colada Smoothie](smoothies/pina-colada-smoothie.md)
+- [Sonic Drive-In Strawberry Cheesecake Shake](smoothies/sonic-drive-in-strawberry-cheesecake-shake.md)
+- [Top Secret Recipes Version of Banana Julius](smoothies/top-secret-recipes-version-of-banana-julius.md)
 
 ## Sauces, seasonings and mixes
 
-### Sauces (79)
+### Sauces (80)
 
 - [4 Ingredient Teriyaki Sauce](sauces/4-ingredient-teriyaki-sauce.md)
 - [Alfredo Sauce Mix](sauces/alfredo-sauce-mix.md)
@@ -1151,6 +1180,7 @@ Total: 1137 recipes.
 - [Green Pea Falafel with Tahini](sauces/green-pea-falafel-with-tahini.md)
 - [Gyoza Dipping Sauce](sauces/gyoza-dipping-sauce.md)
 - [Homemade Caesar Dressing](sauces/homemade-caesar-dressing.md)
+- [Homemade Chocolate-Hazelnut Spread](sauces/homemade-chocolate-hazelnut-spread.md)
 - [Homemade Ranch Seasoning (Dressing Mix)](sauces/homemade-ranch-seasoning-dressing-mix.md)
 - [Horseradish Sauce](sauces/horseradish-sauce.md)
 - [How to Make Vegan Pesto](sauces/how-to-make-vegan-pesto.md)
@@ -1186,38 +1216,32 @@ Total: 1137 recipes.
 - [Tzatziki Sauce Greek Cucumber Yogurt Sauce](sauces/tzatziki-sauce-greek-cucumber-yogurt-sauce.md)
 - [Zimmermans Ketchup](sauces/zimmermans-ketchup.md)
 
-### Seasonings (28)
+### Seasonings (22)
 
-- [5-Spice Pork Stir Fry](seasonings/5-spice-pork-stir-fry.md)
 - [Adobo Seasoning](seasonings/adobo-seasoning.md)
 - [All Purpose Seasoning (Life's Ambrosia)](seasonings/all-purpose-seasoning-lifes-ambrosia.md)
 - [All Purpose Seasoning Mix](seasonings/all-purpose-seasoning-mix.md)
 - [All-Around Seasoning Mix](seasonings/all-around-seasoning-mix.md)
 - [Best All Purpose Seasoning](seasonings/best-all-purpose-seasoning.md)
-- [Caribbean-Spiced Tilapia](seasonings/caribbean-spiced-tilapia.md)
 - [Copycat Montreal Steak Seasoning](seasonings/copycat-montreal-steak-seasoning.md)
-- [Cuban-Spiced Barramundi](seasonings/cuban-spiced-barramundi.md)
-- [Curry-Spiced Chicken](seasonings/curry-spiced-chicken.md)
 - [DIY Pickling Spice](seasonings/diy-pickling-spice.md)
 - [Essence (Emeril's Creole Seasoning)](seasonings/essence-emerils-creole-seasoning.md)
-- [Five Spice Chicken](seasonings/five-spice-chicken.md)
-- [Five-Spice Pork Chops](seasonings/five-spice-pork-chops.md)
-- [Harissa-Spiced Shrimp](seasonings/harissa-spiced-shrimp.md)
+- [Fruit Powder](seasonings/fruit-powder.md)
+- [Homemade Bouillon Powder](seasonings/homemade-bouillon-powder.md)
 - [Homemade Vanilla Bean Paste](seasonings/homemade-vanilla-bean-paste.md)
 - [Horseradish Root Powder](seasonings/horseradish-root-powder.md)
 - [Italian Spice Mix](seasonings/italian-spice-mix.md)
 - [Jamaican Jerk Seasoning Blend](seasonings/jamaican-jerk-seasoning-blend.md)
 - [KFC Spice Blend](seasonings/kfc-spice-blend.md)
 - [Magic Mushroom Powder](seasonings/magic-mushroom-powder.md)
-- [Maple Spiced Pecans](seasonings/maple-spiced-pecans.md)
 - [Mix It Up Pot Roast Seasoning Mix](seasonings/mix-it-up-pot-roast-seasoning-mix.md)
 - [Mixed Spice](seasonings/mixed-spice.md)
-- [Moist Pumpkin Spice Muffins (With Cream Cheese Frosting)](seasonings/moist-pumpkin-spice-muffins.md)
 - [Poultry Seasoning](seasonings/poultry-seasoning.md)
+- [Powdered Ginger](seasonings/powdered-ginger.md)
+- [Powdered Turmeric](seasonings/powdered-turmeric.md)
 - [Redmond's Seasoning Salt Knockoff](seasonings/redmond-seasoning-salt-knockoff.md)
-- [Roast Goose with Five Spice and Honey](seasonings/roast-goose-with-five-spice-and-honey.md)
 
-### Mixes (16)
+### Mixes (18)
 
 - [Baking Powder](mixes/baking-powder.md)
 - [Bisquick Baking Mix](mixes/bisquick-baking-mix.md)
@@ -1229,11 +1253,13 @@ Total: 1137 recipes.
 - [Gluten-Free Flour Mix](mixes/gluten-free-flour-mix.md)
 - [Kim's Gluten Free All Purpose Flour Blend](mixes/kims-gluten-free-all-purpose-flour-blend.md)
 - [Lemon Pepper Blend](mixes/lemon-pepper-blend.md)
+- [Oriental Spicy Chicken Salad](mixes/oriental-spicy-chicken-salad.md)
 - [Paleo Baking Powder](mixes/paleo-baking-powder.md)
 - [Paleo Flour Blend](mixes/paleo-flour-blend.md)
 - [Perfectly Crisp Seafood Coating](mixes/perfectly-crisp-seafood-coating.md)
 - [Potato Casserole Meal in a Jar](mixes/potato-casserole-meal-in-a-jar.md)
 - [Self-Rising Flour](mixes/self-rising-flour.md)
+- [Substitute for Powdered Sugar](mixes/substitute-for-powdered-sugar.md)
 - [Whole Grain Cereal Mix](mixes/whole-grain-cereal-mix.md)
 
 ## Canning and preserving
@@ -1336,7 +1362,7 @@ Total: 1137 recipes.
 
 ## Appetizers and snacks
 
-### Appetizers (17)
+### Appetizers (18)
 
 - [$30 Charcuterie Board vs $130 Charcuterie Board](appetizers/30-charcuterie-board-vs-130-charcuterie-board.md)
 - [Andrew Zimmern Recipe for One-Pot Sticky Chicken Wings](appetizers/andrew-zimmern-recipe-for-one-pot-sticky-chicken-wings.md)
@@ -1344,21 +1370,22 @@ Total: 1137 recipes.
 - [BEST Caramelized Onion Dip Recipe](appetizers/best-caramelized-onion-dip-recipe.md)
 - [Butternut Squash Chips](appetizers/butternut-squash-chips.md)
 - [Coconut and Crispy Chickpea Trail Mix](appetizers/coconut-and-crispy-chickpea-trail-mix.md)
+- [Homemade Hotdog Bites with Jalapeño Beer Cheese Sauce](appetizers/homemade-hotdog-bites-with-jalapeno-beer-cheese-sauce.md)
 - [Homemade Potato Chips in 6 Minutes](appetizers/homemade-potato-chips-in-6-minutes.md)
 - [Italian Bruschetta](appetizers/italian-bruschetta.md)
 - [Jalapeño Poppers](appetizers/jalapeno-poppers.md)
 - [KFC Cajun Honey Wings](appetizers/kfc-cajun-honey-wings.md)
+- [Maple Spiced Pecans](appetizers/maple-spiced-pecans.md)
 - [Onion Dip](appetizers/onion-dip.md)
 - [Roasted Pumpkin Seeds](appetizers/roasted-pumpkin-seeds.md)
 - [Rosemary Thyme Beet Chips](appetizers/rosemary-thyme-beet-chips.md)
 - [Salt & Vinegar Beet Chips](appetizers/salt-vinegar-beet-chips.md)
-- [Stop Throwing Away Orange Peel! Make the Fondest Snack (Only 2 Ingredients)](appetizers/stop-throwing-away-orange-peel-make-the-fondest-snack-only-2-ingredients.md)
 - [Veggie Chips](appetizers/veggie-chips.md)
 - [Zesty Kale Chips](appetizers/zesty-kale-chips.md)
 
 ## Miscellaneous
 
-### Other (70)
+### Other (41)
 
 - [30 Minute Mozzarella Recipe (no microwave)](other/30-minute-mozzarella-recipe-no-microwave.md)
 - [Apple Pectin Stock](other/apple-pectin-stock.md)
@@ -1366,27 +1393,20 @@ Total: 1137 recipes.
 - [Basic Almond Cheese](other/basic-almond-cheese.md)
 - [Candied Nuts](other/candied-nuts.md)
 - [Cat's Meow Crackers](other/cats-meow-crackers.md)
-- [Cheddar's Monte Cristo](other/cheddars-monte-cristo.md)
 - [Cheddar's Painkiller](other/cheddars-painkiller.md)
 - [Chipotle's Copycat Barbacoa](other/chipotles-copycat-barbacoa.md)
 - [Copycat Cafe Zupas Poppyseed Dressing and Spinach Bleu Cheese Salad](other/copycat-cafe-zupas-poppyseed-dressing-and-spinach-bleu-cheese-salad.md)
 - [Creamy Mac&Cheese](other/creamy-mac-and-cheese.md)
 - [Detox Water Spend With Pennies](other/detox-water-spend-with-pennies.md)
 - [Disney Dole Whip](other/disney-dole-whip.md)
-- [Disney's Famous Grilled Cheese](other/disneys-famous-grilled-cheese.md)
 - [DIY Cheddar Brats Recipe - Suttons Daze](other/diy-cheddar-brats-recipe-suttons-daze.md)
 - [Easy Roux](other/easy-roux.md)
 - [French Dip Instant Pot Slow Cooker](other/french-dip-instant-pot-slow-cooker.md)
-- [Fruit Powder](other/fruit-powder.md)
 - [Ginger Ale](other/ginger-ale.md)
 - [Golden Syrup](other/golden-syrup.md)
-- [Grandma's Polish Perogies](other/grandmas-polish-perogies.md)
 - [Grandma’s Homemade Fresh Cheese](other/grandmas-homemade-fresh-cheese.md)
 - [Gyros Meat](other/gyros-meat.md)
-- [Hardtack](other/hardtack.md)
 - [HEB Ricotta Cheese](other/heb-ricotta-cheese.md)
-- [Homemade Bouillon Powder](other/homemade-bouillon-powder.md)
-- [Homemade Chocolate-Hazelnut Spread](other/homemade-chocolate-hazelnut-spread.md)
 - [Homemade Corn Dogs](other/homemade-corn-dogs.md)
 - [Homemade Greek Yogurt](other/homemade-greek-yogurt.md)
 - [Homemade Pear (Any Fruit) Fruit Rollups](other/homemade-pear-any-fruit-fruit-rollups.md)
@@ -1394,37 +1414,15 @@ Total: 1137 recipes.
 - [Hot Italian Giardiniera](other/hot-italian-giardiniera.md)
 - [How To Make Fruit Pectin Escoffier](other/how-to-make-fruit-pectin-escoffier.md)
 - [How to Make Homemade Garlic Salt Alphafoodie](other/how-to-make-homemade-garlic-salt-alphafoodie.md)
-- [How to Make Kamut® Sandwich Bread](other/how-to-make-kamut-sandwich-bread.md)
-- [How to Revive the Dry Start](other/how-to-revive-the-dry-start.md)
-- [In-N-Out Double-Double](other/in-n-out-double-double.md)
 - [Instant Pot Five Things](other/instant-pot-five-things.md)
-- [KFC Original Recipe](other/kfc-original-recipe.md)
-- [Lemon-Pepper Tuna](other/lemon-pepper-tuna.md)
-- [Lime Rickey](other/lime-rickey.md)
 - [Lucky Life Stir Fry](other/lucky-life-stir-fry.md)
-- [Mint Syrup](other/mint-syrup.md)
 - [Mixed Peel](other/mixed-peel.md)
-- [Nabisco Honey Maid Grahams](other/nabisco-honey-maid-grahams.md)
 - [NOLA Cuisine Recipe](other/nola-cuisine-recipe.md)
-- [Original Chick-Fil-A Chicken Nuggets](other/original-chick-fil-a-chicken-nuggets.md)
-- [Paella](other/paella.md)
-- [Pain de Campagne (Country Bread)](other/pain-de-campagne-country-bread.md)
-- [Pan Cubano](other/pan-cubano.md)
 - [Parmesan Cream](other/parmesan-cream.md)
-- [Pierogi](other/pierogi.md)
-- [Powdered Ginger](other/powdered-ginger.md)
-- [Powdered Turmeric](other/powdered-turmeric.md)
 - [Power Butter](other/power-butter.md)
-- [Pressure Cooker Kalua Pig](other/pressure-cooker-kalua-pig.md)
-- [Quinine Syrup](other/quinine-syrup.md)
-- [School Lunchroom Cafeteria Rolls](other/school-lunchroom-cafeteria-rolls.md)
-- [Sonic Drive-In Strawberry Cheesecake Shake](other/sonic-drive-in-strawberry-cheesecake-shake.md)
 - [Spicy Ranch](other/spicy-ranch.md)
-- [Stromboli](other/stromboli.md)
 - [Sugar Coated Pecans](other/sugar-coated-pecans.md)
 - [The Kitchen Diva's Power Bars](other/the-kitchen-divas-power-bars.md)
-- [Top Secret Recipes Version of Banana Julius](other/top-secret-recipes-version-of-banana-julius.md)
-- [Top Secret Recipes Version of Doubletree Hotel's Chocolate Chip](other/top-secret-recipes-version-of-doubletree-hotels-chocolate-chip.md)
 - [Traditional Ricotta Cheese From Whey](other/traditional-ricotta-cheese-from-whey.md)
 - [Traditional Yogurt Instructions](other/traditional-yogurt-instructions.md)
 - [Veggie Wash](other/veggie-wash.md)
